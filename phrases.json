@@ -1,0 +1,302 @@
+[
+    {
+        "id": 0,
+        "quote": "Who says you're not perfect?",
+        "author": "Selena Gomez",
+        "year": 2011
+    },
+    {
+        "id": 1,
+        "quote": "We don't talk anymore, like we used to do",
+        "author": "Charlie Puth ft. Selena Gomez",
+        "year": 2016
+    },
+    {
+        "id": 2,
+        "quote": "It's my life, it's now or never",
+        "author": "Bon Jovi",
+        "year": 2000
+    },
+    {
+        "id": 3,
+        "quote": "Come as you are, as you were",
+        "author": "Nirvana",
+        "year": 1991
+    },
+    {
+        "id": 4,
+        "quote": "Let it be, let it be, let it be, let it be",
+        "author": "The Beatles",
+        "year": 1970
+    },
+    {
+        "id": 5,
+        "quote": "Don't stop thinking about tomorrow",
+        "author": "Fleetwood Mac",
+        "year": 1977
+    },
+    {
+        "id": 6,
+        "quote": "'Cause we were raised to see life as fun and take it if we can",
+        "author": "The Cranberries",
+        "year": 1994
+    },
+    {
+        "id": 7,
+        "quote": "We are young, heartache to heartache we stand",
+        "author": "Pat Benatar",
+        "year": 1983
+    },
+    {
+        "id": 8,
+        "quote": "Talk about our future like we had a clue. Never planned that one day, I'd be losing you",
+        "author": "Katy Perry",
+        "year": 2010
+    },
+    {
+        "id": 9,
+        "quote": "Don't stop believin', hold on to that feeling",
+        "author": "Journey",
+        "year": 1981
+    },
+    {
+        "id": 10,
+        "quote": "We don't need no education",
+        "author": "Pink Floyd",
+        "year": 1979
+    },
+    {
+        "id": 11,
+        "quote": "I don't wanna play right now, I'm just getting faded",
+        "author": "Jonas Brothers",
+        "year": 2025
+    },
+    {
+        "id": 12,
+        "quote": "Every breath you take, I'll be watching you",
+        "author": "The Police",
+        "year": 1983
+    },
+    {
+        "id": 13,
+        "quote": "You may say I'm a dreamer, but I'm not the only one",
+        "author": "John Lennon",
+        "year": 1971
+    },
+    {
+        "id": 14,
+        "quote": "I'm a creep, I'm a weirdo",
+        "author": "Radiohead",
+        "year": 1992
+    },
+    {
+        "id": 15,
+        "quote": "With the lights out, it's less dangerous",
+        "author": "Nirvana",
+        "year": 1991
+    },
+    {
+        "id": 16,
+        "quote": "Hello from the other side",
+        "author": "Adele",
+        "year": 2015
+    },
+    {
+        "id": 17,
+        "quote": "I came in like a wrecking ball",
+        "author": "Miley Cyrus",
+        "year": 2013
+    },
+    {
+        "id": 18,
+        "quote": "I want to hold your hand",
+        "author": "The Beatles",
+        "year": 1963
+    },
+    {
+        "id": 19,
+        "quote": "Because maybe, you're gonna be the one that saves me",
+        "author": "Oasis",
+        "year": 1995
+    },
+    {
+        "id": 20,
+        "quote": "We will, we will rock you",
+        "author": "Queen",
+        "year": 1977
+    },
+    {
+        "id": 21,
+        "quote": "I still haven't found what I'm looking for",
+        "author": "U2",
+        "year": 1987
+    },
+    {
+        "id": 22,
+        "quote": "Hit me baby one more time",
+        "author": "Britney Spears",
+        "year": 1998
+    },
+    {
+        "id": 23,
+        "quote": "Shine bright like a diamond",
+        "author": "Rihanna",
+        "year": 2012
+    },
+    {
+        "id": 24,
+        "quote": "Wake me up when September ends",
+        "author": "Green Day",
+        "year": 2004
+    },
+    {
+        "id": 25,
+        "quote": "So wake me up when it's all over",
+        "author": "Avicii",
+        "year": 2013
+    },
+    {
+        "id": 26,
+        "quote": "Cause I got that sunshine in my pocket",
+        "author": "Justin Timberlake",
+        "year": 2016
+    },
+    {
+        "id": 27,
+        "quote": "You shook me all night long",
+        "author": "AC/DC",
+        "year": 1980
+    },
+    {
+        "id": 28,
+        "quote": "And I will always love you",
+        "author": "Whitney Houston",
+        "year": 1992
+    },
+    {
+        "id": 29,
+        "quote": "Sweet dreams are made of this",
+        "author": "Eurythmics",
+        "year": 1983
+    },
+    {
+        "id": 30,
+        "quote": "Every little thing is gonna be alright",
+        "author": "Bob Marley",
+        "year": 1977
+    },
+    {
+        "id": 31,
+        "quote": "Say my name, say my name",
+        "author": "Destiny's Child",
+        "year": 1999
+    },
+    {
+        "id": 32,
+        "quote": "In the end, it doesn't even matter",
+        "author": "Linkin Park",
+        "year": 2000
+    },
+    {
+        "id": 33,
+        "quote": "I got a feeling that tonight's gonna be a good night",
+        "author": "Black Eyed Peas",
+        "year": 2009
+    },
+    {
+        "id": 34,
+        "quote": "You're beautiful, it's true",
+        "author": "James Blunt",
+        "year": 2005
+    },
+    {
+        "id": 35,
+        "quote": "Oops!... I did it again",
+        "author": "Britney Spears",
+        "year": 2000
+    },
+    {
+        "id": 36,
+        "quote": "Nothing else matters",
+        "author": "Metallica",
+        "year": 1991
+    },
+    {
+        "id": 37,
+        "quote": "Californication",
+        "author": "Red Hot Chili Peppers",
+        "year": 1999
+    },
+    {
+        "id": 38,
+        "quote": "Don't let me down",
+        "author": "The Chainsmokers ft. Daya",
+        "year": 2016
+    },
+    {
+        "id": 39,
+        "quote": "Take me home, country roads",
+        "author": "John Denver",
+        "year": 1971
+    },
+    {
+        "id": 40,
+        "quote": "I wanna dance with somebody",
+        "author": "Whitney Houston",
+        "year": 1987
+    },
+    {
+        "id": 41,
+        "quote": "Boulevard of broken dreams",
+        "author": "Green Day",
+        "year": 2004
+    },
+    {
+        "id": 42,
+        "quote": "Rolling in the deep",
+        "author": "Adele",
+        "year": 2010
+    },
+    {
+        "id": 43,
+        "quote": "I thought nothing could go wrong, but I was wrong",
+        "author": "The Cranberries",
+        "year": 1993
+    },
+    {
+        "id": 44,
+        "quote": "Dreams of loneliness, like a heartbeat drives you mad",
+        "author": "Fleetwood Mac",
+        "year": 1977
+    },
+    {
+        "id": 45,
+        "quote": "Time after time",
+        "author": "Cyndi Lauper",
+        "year": 1983
+    },
+    {
+        "id": 46,
+        "quote": "I kissed a girl and I liked it",
+        "author": "Katy Perry",
+        "year": 2008
+    },
+    {
+        "id": 47,
+        "quote": "Somebody once told me the world is gonna roll me",
+        "author": "Smash Mouth",
+        "year": 1999
+    },
+    {
+        "id": 48,
+        "quote": "Let it be, whisper words of wisdom",
+        "author": "The Beatles",
+        "year": 1970
+    },
+    {
+        "id": 49,
+        "quote": "You're my wonderwall",
+        "author": "Oasis",
+        "year": 1995
+    }
+]
